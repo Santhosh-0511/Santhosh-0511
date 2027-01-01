@@ -21,7 +21,7 @@
 ### 👨‍💻 About Me
 
 - 🔭 **Currently working on**: **GenAI / RAG** workflows, **LangChain & LangGraph** apps, and scalable **FastAPI** backends  
-- 🌱 **Learning**: Advanced Deep Learning (Transformers, LLMs) & GenAI  
+- 🌱 **Learning**: **Agentic AI**, **LLM Evaluation & Optimization**, and **System Design**  
 - 💬 **Ask me about**: Machine Learning, Python, Deep Learning, Data Science  
 - 📫 **Reach me at**: [santhoshpalnati11@gmail.com](mailto:santhoshpalnati11@gmail.com)  
 - ⚡ **Fun Fact**: My models don’t overfit... they just love training data too much 😅  
