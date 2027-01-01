@@ -1,20 +1,26 @@
+<h1 align="center">Santhosh Palnati</h1>
+
 <p align="center">
-  <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="40px"> Hi, I am Santhosh Palanti
+  <strong>AI &amp; GenAI Engineer</strong> · <strong>Full-Stack Developer</strong> · <strong>CS Undergrad @ IIIT Lucknow</strong>
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/ML%20Enthusiast-blue?style=for-the-badge">
-  <img src="https://img.shields.io/badge/Open%20Source%20Contributor-green?style=for-the-badge">
-  <img src="https://img.shields.io/badge/Neural%20Network%20Tinkerer-orange?style=for-the-badge">
+  <a href="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&pause=1200&color=58A6FF&center=true&vCenter=true&width=600&lines=Building+LLM%2C+RAG+%26+LangGraph+Systems;Designing+Scalable+FastAPI+%26+React+Apps;ML+Wing+Member+%40+Axios%2C+IIIT+Lucknow" target="_blank">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&pause=1200&color=58A6FF&center=true&vCenter=true&width=600&lines=Building+LLM%2C+RAG+%26+LangGraph+Systems;Designing+Scalable+FastAPI+%26+React+Apps;ML+Wing+Member+%40+Axios%2C+IIIT+Lucknow" alt="Typing SVG" />
+  </a>
 </p>
 
-
+<p align="center">
+  <img src="https://img.shields.io/badge/AI%20%26%20GenAI-6366F1?style=for-the-badge" alt="AI & GenAI"/>
+  <img src="https://img.shields.io/badge/Full--Stack%20Dev-0EA5E9?style=for-the-badge" alt="Full-Stack Dev"/>
+  <img src="https://img.shields.io/badge/Open%20Source-10B981?style=for-the-badge" alt="Open Source"/>
+</p>
 
 ---
 
 ### 👨‍💻 About Me
 
-- 🔭 **Currently working on**: ML model optimization and deployment projects  
+- 🔭 **Currently working on**: **GenAI / RAG** workflows, **LangChain & LangGraph** apps, and scalable **FastAPI** backends  
 - 🌱 **Learning**: Advanced Deep Learning (Transformers, LLMs) & GenAI  
 - 💬 **Ask me about**: Machine Learning, Python, Deep Learning, Data Science  
 - 📫 **Reach me at**: [santhoshpalnati11@gmail.com](mailto:santhoshpalnati11@gmail.com)  
@@ -22,56 +28,53 @@
 
 ---
 
-## 🛠️ Tech Stack 
+## 🛠️ Tech Stack
 
-### 🗣️ Languages  
+### 🗣️ Languages
 <p>
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
-  <img src="https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white"/>
-  <img src="https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Java-007396?style=for-the-badge&logo=java&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python"/>
+  <img src="https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white" alt="C++"/>
+  <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java"/>
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript"/>
 </p>
 
-### 🤖 Machine Learning / Deep Learning  
+### 🤖 AI, GenAI & ML Frameworks
 <p>
-  <img src="https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white"/>
-  <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white"/>
-  <img src="https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikit-learn&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Keras-D00000?style=for-the-badge&logo=keras&logoColor=white"/>
+  <img src="https://img.shields.io/badge/LLMs%20%26%20RAG-4F46E5?style=for-the-badge&logoColor=white" alt="LLMs & RAG"/>
+  <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white" alt="LangChain"/>
+  <img src="https://img.shields.io/badge/LangGraph-0F172A?style=for-the-badge&logoColor=white" alt="LangGraph"/>
+  <img src="https://img.shields.io/badge/NLP-0EA5E9?style=for-the-badge&logoColor=white" alt="NLP"/>
+  <img src="https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white" alt="TensorFlow"/>
+  <img src="https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikit-learn&logoColor=white" alt="scikit-learn"/>
 </p>
 
-### 📊 Data Science & Visualization  
+### 🎨 Frontend
 <p>
-  <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Numpy-013243?style=for-the-badge&logo=numpy&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Matplotlib-ffffff?style=for-the-badge&logo=plotly&logoColor=black"/>
-  <img src="https://img.shields.io/badge/Seaborn-004d40?style=for-the-badge&logoColor=white"/>
+  <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React"/>
+  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript"/>
+  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5"/>
+  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3"/>
 </p>
 
-### 🎨 Frontend  
+### ⚙️ Backend
 <p>
-  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white"/>
-  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white"/>
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black"/>
-  <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB"/>
+  <img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white" alt="FastAPI"/>
+  <img src="https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white" alt="Flask"/>
+  <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" alt="Node.js"/>
 </p>
 
-### ⚙️ Backend  
+### 🗄️ Databases & Data Engineering
 <p>
-  <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=node.js&logoColor=white"/>
+  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL"/>
+  <img src="https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white" alt="MongoDB"/>
+  <img src="https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black" alt="Firebase"/>
+  <img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white" alt="SQL"/>
 </p>
 
-### 🛠️ Tools & Platforms  
+### 🐳 DevOps & Tools
 <p>
-  <img src="https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white"/>
-  <img src="https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=visual-studio-code&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white"/>
-</p>
-
-### 🌐 Web Frameworks / Hosting  
-<p>
-  <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker"/>
+  <img src="https://img.shields.io/badge/Git%20%26%20GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="Git & GitHub"/>
 </p>
 
  
@@ -87,6 +90,10 @@
 <h2 align="left">🤝 Connect with Me</h2>
 
 <p align="center">
+  <a href="https://santhosh1105-portfolio.vercel.app/" target="_blank" style="text-decoration:none;">
+    <img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=000000&labelColor=FFFFFF&color=FFFFFF" alt="Portfolio"/>
+  </a>
+  &nbsp;
   <a href="mailto:santhoshpalnati11@gmail.com" target="_blank" style="text-decoration:none;">
     <img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=EA4335&labelColor=FFFFFF&color=FFFFFF" alt="Gmail"/>
   </a>
